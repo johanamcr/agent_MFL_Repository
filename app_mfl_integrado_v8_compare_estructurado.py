@@ -52,7 +52,7 @@ TRACKER_TITLE = "MFL Tracker - Deliverables Report"
 
 
 st.set_page_config(
-    page_title="MFL Research Assistant",
+    page_title="AI Agent for Evidence Synthesis of the CGIAR Multifunctional Landscape Science Program - MFL SP",
     page_icon="🌿",
     layout="wide"
 )
@@ -325,9 +325,9 @@ def load_public_catalog():
             uid = str(item.get("item_uuid") or "")
             if uid:
                 records[uid] = item
-    if len(records) < 517:
+    if len(records) < 568:
         raise ValueError(
-            f"El catalogo contiene {len(records)} outputs; se esperaban al menos 517."
+            f"El catalogo contiene {len(records)} outputs; se esperaban al menos 568."
         )
     return records
 
@@ -6023,11 +6023,11 @@ st.markdown(
             <span class="hero-badge">CGIAR · MFL</span>
             <span class="hero-status">Active Agent</span>
         </div>
-        <h1 class="hero-title">MFL Research Assistant</h1>
+        <h1 class="hero-title">AI Agent for Evidence Synthesis of the CGIAR Multifunctional Landscape Science Program - MFL SP</h1>
         <p class="hero-desc">
         Explore {len(load_public_catalog())} outputs from official CGSpace collection of the CGIAR Scientific Program on Multifunctional Landscapes. Ask a question or enter keywords; the assistant will search the documents and generate a response.
         </p>
-        <div class="hero-update">Updated: 18 Nov 2026</div>
+        <div class="hero-update">Updated: 10 Dec 2026</div>
         <div class="hero-meta">
             Source corpus: Official CGSpace collection for the CGIAR Science Program on Multifunctional Landscapes
             &nbsp;·&nbsp; Gemini Flash Lite
